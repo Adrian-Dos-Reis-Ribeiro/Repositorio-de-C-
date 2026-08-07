@@ -1,0 +1,25 @@
+c++/
+├── .gitignore
+├── .vscode/
+├── c++_projetos/
+├── if else/
+...
+# Arquivos compilados
+*.exe
+*.o
+*.out
+
+# Pastas de compilação
+build/
+**/build/
+
+# Pasta de saída de compilação
+# Se quiser manter os .cpp dentro de output, NÃO ignore a pasta inteira.
+
+# Arquivos temporários do sistema
+*.tmp
+*.log
+
+# Configurações locais do VS Code
+# Descomente se não quiser versionar configurações do VS Code:
+# .vscode/
